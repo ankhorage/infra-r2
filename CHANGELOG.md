@@ -1,5 +1,11 @@
 # @ankhorage/r2
 
+## 0.3.1
+
+### Patch Changes
+
+- fa30985: update packages
+
 ## 0.3.0
 
 ### Minor Changes

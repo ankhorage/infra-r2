@@ -1,9 +1,11 @@
 [
   {
     "name": "CloudflareR2ControlPlaneOptions",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/r2.ts",
     "sourceLocation": {
@@ -11,8 +13,12 @@
       "line": 23,
       "column": 1
     },
-    "exportPaths": ["src/index.ts"],
-    "relatedSymbols": ["R2Fetch"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "R2Fetch"
+    ],
     "signatures": [],
     "members": [
       {
@@ -34,9 +40,11 @@
   },
   {
     "name": "createCloudflareR2ControlPlane",
+    "title": null,
     "description": "Create the concrete Cloudflare REST adapter for R2 bucket lifecycle operations.",
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/features/object-storage/adapters/outbound/createCloudflareR2ControlPlane.ts",
     "sourceLocation": {
@@ -44,8 +52,13 @@
       "line": 13,
       "column": 1
     },
-    "exportPaths": ["src/index.ts"],
-    "relatedSymbols": ["CloudflareR2ControlPlaneOptions", "R2BucketControlPlane"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "CloudflareR2ControlPlaneOptions",
+      "R2BucketControlPlane"
+    ],
     "signatures": [
       {
         "label": "(options?: CloudflareR2ControlPlaneOptions) => R2BucketControlPlane",
@@ -66,9 +79,11 @@
   },
   {
     "name": "createInfraAdapter",
+    "title": null,
     "description": "Create the canonical Cloudflare R2 object-storage adapter entrypoint.\n\nThe default adapter uses Cloudflare's account API. Callers may inject another control-plane\nadapter for deterministic tests or another trusted execution environment.",
     "isReadme": true,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/features/object-storage/composition/createInfraAdapter.ts",
     "sourceLocation": {
@@ -76,8 +91,12 @@
       "line": 19,
       "column": 1
     },
-    "exportPaths": ["src/index.ts"],
-    "relatedSymbols": ["R2AdapterOptions"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "R2AdapterOptions"
+    ],
     "signatures": [
       {
         "label": "(options?: R2AdapterOptions) => InfraServiceAdapter",
@@ -98,9 +117,11 @@
   },
   {
     "name": "infraAdapterDescriptor",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "value",
     "modulePath": "src/constants/infra.ts",
     "sourceLocation": {
@@ -108,7 +129,9 @@
       "line": 5,
       "column": 14
     },
-    "exportPaths": ["src/index.ts"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [],
@@ -116,9 +139,11 @@
   },
   {
     "name": "R2AdapterOptions",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/r2.ts",
     "sourceLocation": {
@@ -126,8 +151,12 @@
       "line": 30,
       "column": 1
     },
-    "exportPaths": ["src/index.ts"],
-    "relatedSymbols": ["R2BucketControlPlane"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "R2BucketControlPlane"
+    ],
     "signatures": [],
     "members": [
       {
@@ -142,9 +171,11 @@
   },
   {
     "name": "R2BucketControlPlane",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/r2.ts",
     "sourceLocation": {
@@ -152,8 +183,13 @@
       "line": 13,
       "column": 1
     },
-    "exportPaths": ["src/index.ts"],
-    "relatedSymbols": ["R2BucketObservation", "R2CloudRequest"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "R2BucketObservation",
+      "R2CloudRequest"
+    ],
     "signatures": [],
     "members": [
       {
@@ -182,9 +218,11 @@
   },
   {
     "name": "R2BucketObservation",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/r2.ts",
     "sourceLocation": {
@@ -192,7 +230,9 @@
       "line": 3,
       "column": 1
     },
-    "exportPaths": ["src/index.ts"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -208,9 +248,11 @@
   },
   {
     "name": "R2CloudRequest",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/r2.ts",
     "sourceLocation": {
@@ -218,7 +260,9 @@
       "line": 7,
       "column": 1
     },
-    "exportPaths": ["src/index.ts"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -248,9 +292,11 @@
   },
   {
     "name": "R2Fetch",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "src/types/r2.ts",
     "sourceLocation": {
@@ -258,7 +304,9 @@
       "line": 28,
       "column": 1
     },
-    "exportPaths": ["src/index.ts"],
+    "exportPaths": [
+      "src/index.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [],

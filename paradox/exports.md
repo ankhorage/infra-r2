@@ -8,10 +8,10 @@ Source: `src/types/r2.ts:23:1`
 
 ### Members
 
-| Name       | Kind     | Type                   | Required | Description |
-| ---------- | -------- | ---------------------- | -------- | ----------- |
-| apiBaseUrl | property | `string \| undefined`  | no       |             |
-| fetch      | property | `R2Fetch \| undefined` | no       |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| apiBaseUrl | property | `string \| undefined` | no |  |
+| fetch | property | `R2Fetch \| undefined` | no |  |
 
 ## createCloudflareR2ControlPlane
 
@@ -58,9 +58,9 @@ Source: `src/types/r2.ts:30:1`
 
 ### Members
 
-| Name  | Kind     | Type                                | Required | Description |
-| ----- | -------- | ----------------------------------- | -------- | ----------- |
-| cloud | property | `R2BucketControlPlane \| undefined` | no       |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| cloud | property | `R2BucketControlPlane \| undefined` | no |  |
 
 ## R2BucketControlPlane
 
@@ -70,11 +70,11 @@ Source: `src/types/r2.ts:13:1`
 
 ### Members
 
-| Name              | Kind   | Type                                                                                                    | Required | Description |
-| ----------------- | ------ | ------------------------------------------------------------------------------------------------------- | -------- | ----------- |
-| createBucketAsync | method | `(request: R2CloudRequest & { readonly bucket: string; }) => Promise<InfraResult<R2BucketObservation>>` | yes      |             |
-| deleteBucketAsync | method | `(request: R2CloudRequest & { readonly bucket: string; }) => Promise<InfraResult<null>>`                | yes      |             |
-| listBucketsAsync  | method | `(request: R2CloudRequest) => Promise<InfraResult<readonly R2BucketObservation[]>>`                     | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| createBucketAsync | method | `(request: R2CloudRequest & { readonly bucket: string; }) => Promise<InfraResult<R2BucketObservation>>` | yes |  |
+| deleteBucketAsync | method | `(request: R2CloudRequest & { readonly bucket: string; }) => Promise<InfraResult<null>>` | yes |  |
+| listBucketsAsync | method | `(request: R2CloudRequest) => Promise<InfraResult<readonly R2BucketObservation[]>>` | yes |  |
 
 ## R2BucketObservation
 
@@ -84,9 +84,9 @@ Source: `src/types/r2.ts:3:1`
 
 ### Members
 
-| Name | Kind     | Type     | Required | Description |
-| ---- | -------- | -------- | -------- | ----------- |
-| name | property | `string` | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| name | property | `string` | yes |  |
 
 ## R2CloudRequest
 
@@ -96,11 +96,11 @@ Source: `src/types/r2.ts:7:1`
 
 ### Members
 
-| Name      | Kind     | Type                       | Required | Description |
-| --------- | -------- | -------------------------- | -------- | ----------- |
-| accountId | property | `string`                   | yes      |             |
-| apiToken  | property | `string`                   | yes      |             |
-| signal    | property | `AbortSignal \| undefined` | no       |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| accountId | property | `string` | yes |  |
+| apiToken | property | `string` | yes |  |
+| signal | property | `AbortSignal \| undefined` | no |  |
 
 ## R2Fetch
 
