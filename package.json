@@ -57,15 +57,15 @@
     "version-packages": "ankhorage-changeset version"
   },
   "dependencies": {
-    "@ankhorage/contracts": "^26.2.2",
-    "@ankhorage/utility": "^0.8.0"
+    "@ankhorage/contracts": "^27.0.1",
+    "@ankhorage/utility": "^1.11.0"
   },
   "devDependencies": {
-    "@ankhorage/devtools": "^2.3.30",
-    "@ankhorage/paradox": "^0.1.24",
-    "@types/bun": "^1.4.2",
-    "@types/node": "^26.4.1",
+    "@ankhorage/devtools": "^2.12.13",
+    "@ankhorage/paradox": "^0.6.1",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.11",
     "typescript": "~6.0.3"
   },
-  "packageManager": "bun@1.4.2"
+  "packageManager": "bun@1.4.5"
 }
